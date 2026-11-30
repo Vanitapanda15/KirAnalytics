@@ -1,0 +1,31 @@
+:root{color-scheme:light;--pine:#103a34;--cream:#fbfae7;--lilac:#edd6f7;--muted:#c1ded0;--ink:#182521}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+.masthead{display:flex;justify-content:space-between;align-items:center;gap:1rem;max-width:1180px;margin:auto;padding:1.3rem clamp(1rem,4vw,3rem);border-bottom:1px solid #d9dfca}
+.brand{font-size:1.5rem;font-weight:850;letter-spacing:-.06em}
+.location,.small,label,.store-header span{font-size:.82rem;font-weight:650}
+main{max-width:1180px;margin:auto;padding:1rem clamp(1rem,4vw,3rem) 3rem}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,5vw,4rem);background:var(--pine);color:var(--cream);border-radius:1.5rem;padding:clamp(1.3rem,4vw,3rem);align-items:center}
+h1{font-size:clamp(2.3rem,6vw,4.3rem);line-height:1.02;letter-spacing:-.07em;margin:0}
+em{color:var(--lilac);font-family:Georgia,serif;font-weight:400}
+.hero>div>p{max-width:35ch}
+button,select,input{font:inherit;border-radius:.6rem;border:1px solid transparent}
+button{cursor:pointer;background:var(--lilac);color:var(--ink);font-weight:700;padding:.65rem .85rem}
+button:disabled{cursor:default;opacity:.65}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #bd79d5;outline-offset:3px}
+.mic{display:block;margin:1.3rem 0 .7rem;font-size:1.04rem}
+select{margin-left:.35rem;background:var(--cream);color:var(--ink);padding:.23rem}
+.conversation{border:1px solid #64877a;border-radius:1rem;padding:1rem;background:#1c4a40;min-height:214px}
+.conversation p{margin:0 0 .75rem}
+.heard{color:var(--muted);font-style:italic}
+.row{display:flex;gap:.35rem;margin-top:.3rem}
+input{min-width:0;width:100%;background:var(--cream);color:var(--ink);padding:.55rem}
+.examples{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0 1.5rem}
+.examples button{background:#e2eee3;border-color:#c0d5c3;font-size:.84rem}
+.store-header{display:flex;justify-content:space-between;align-items:center}
+h2{margin:0 0 .6rem;font-size:1.7rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem}
+.item{padding:1rem;background:#fffef4;border:1px solid #d7ddca;border-radius:.9rem}
+.item h3,.item p{margin:0 0 .32rem}
+.item .low{color:#8b3c24}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.masthead{gap:.5rem}.location{text-align:right}}

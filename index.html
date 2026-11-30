@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>KirAnalytics | Your voice-first kirana</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <header class="masthead"><div class="brand">KirAnalytics</div><div class="location">Bengaluru · 560102</div></header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <h1>Run your kirana<br><em>by voice.</em></h1>
+        <p>Check stock, compare shelf prices, and record deliveries while you’re at the counter.</p>
+        <button id="mic" class="mic" type="button">Start voice session</button>
+        <label for="language">Reply language</label>
+        <select id="language"><option value="hi-IN">Hindi</option><option value="kn-IN">Kannada</option><option value="en-IN">English</option></select>
+      </div>
+      <div class="conversation">
+        <p class="small" id="status" role="status">Ready to listen</p>
+        <div aria-live="polite">
+          <p id="heard" class="heard"></p>
+          <p id="reply">Try asking, “Parle-G bada wala kitna bacha?”</p>
+        </div>
+        <form id="command">
+          <label for="input" class="small">Type or dictate a command</label>
+          <div class="row"><input id="input" autocomplete="off" required maxlength="250" placeholder="Parle-G bada wala kitna bacha?"><button type="submit">Send</button></div>
+        </form>
+      </div>
+    </section>
+    <section class="examples" aria-label="Example commands">
+      <button type="button" data-command="Parle-G bada wala kitna bacha? Blinkit pe kitne ka hai?">Check Parle-G stock</button>
+      <button type="button" data-command="Fortune one-litre aaru bottle add maadi">Log a Fortune delivery</button>
+      <button type="button" data-command="Kal kya mangwana hai?">Check reorder list</button>
+    </section>
+    <section class="store" aria-labelledby="stock-title">
+      <div class="store-header"><h2 id="stock-title">Your shelf</h2><span>Demo store</span></div>
+      <div class="grid" id="inventory"></div>
+    </section>
+  </main>
+</body>
+</html>
